@@ -1,0 +1,42 @@
+@import url("https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* basic font formatting */
+body {
+  font-family: "Libre Franklin", sans-serif;
+  line-height: 1.5;
+}
+/* make image flex with container */
+img {
+  max-width: 100%;
+  border-radius: 5px;
+}
+/* styling our button links */
+.button {
+  display: inline-block;
+  background-color: #af3702;
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  text-decoration: none;
+}
+.button:hover {
+  background-color: #380100;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 550px) {
+  .card-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 700px) {
+  .card-container {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
